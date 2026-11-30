@@ -1,4 +1,4 @@
-# Senior Embedded Software Engineer | C/C++ | Embedded Linux/RTOS | AI Inference & Performance Optimization
+# Senior Embedded Software Engineer | C/C++ | Embedded Linux/RTOS | Performance Optimization & AI Inference
 
 I develop **embedded C/C++ software** across embedded Linux, RTOS, and bare-metal systems, targeting Arm Cortex-M/A, ESP32, and RISC-V platforms. My background includes real-time and multithreaded software, device drivers, communication protocols, digital signal processing, memory-efficient design, hardware/software integration, and performance optimization.
 
