@@ -4,7 +4,7 @@ I develop **embedded C/C++ software** across embedded Linux, RTOS, and bare-meta
 
 My recent engineering work includes embedded AI inference runtimes, architecture-specific INT8 kernels, SIMD and assembly optimization, multicore execution, and FPGA-based acceleration. I contribute to semiconductor-vendor-maintained open-source libraries, emphasizing correctness, API compatibility, benchmark-driven optimization, and validation on physical hardware.
 
-[Executive Summary: Embedded Software & AI Performance](./executive_summary_preview_1600.png)
+[Executive Summary: Embedded Software & AI Performance](./Open-Source Contributions Engineering Infographic.webp)
 
 ## Open-Source Contributions
 
