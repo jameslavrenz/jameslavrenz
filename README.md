@@ -1,6 +1,6 @@
 # Embedded Systems & AI Inference
 
-Senior embedded software engineer specializing in C/C++, DSP/AI acceleration, and performance optimization across microcontrollers, CPUs, GPUs, and FPGAs.
+Senior embedded software engineer specializing in C/C++, DSP/AI acceleration, and performance optimization across MCUs, MPUs, GPUs, and FPGAs.
 
 My open-source work focuses on computational kernels, architecture-specific optimization, multicore execution, and hardware-validated performance improvements.
 
