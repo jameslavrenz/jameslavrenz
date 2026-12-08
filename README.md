@@ -36,7 +36,7 @@ My open-source work focuses on computational kernels, architecture-specific opti
 
 ## Technical Skills
 
-C/C++ · CUDA/CUTLASS · Embedded Linux · Zephyr · FreeRTOS/ESP-IDF · Bare-metal firmware · Device drivers · SIMD/Helium · GEMM · Quantized inference · FPGA acceleration
+C/C++ · Embedded Linux · RTOS · Zephyr · FreeRTOS/ESP-IDF · Bare-metal firmware · Device drivers · Multithreading & multicore programming · DSP · SIMD/Helium · Assembly · Quantized AI inference · GEMM · CUDA/CUTLASS · FPGA acceleration
 
 ---
 
