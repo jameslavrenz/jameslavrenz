@@ -34,7 +34,7 @@ My open-source work focuses on computational kernels, architecture-specific opti
 | [KWSKit](https://github.com/NetKit-Labs/kwskit) | Zephyr RTOS, streaming audio, DSP and AI inference |
 | [adxl345](https://github.com/NetKit-Labs/adxl345) / [uartcom](https://github.com/NetKit-Labs/uartcom) | Linux kernel drivers and bare-metal firmware |
 
-## Technical Expertise
+## Technical Skills
 
 C/C++ · CUDA/CUTLASS · Embedded Linux · Zephyr · FreeRTOS/ESP-IDF · Bare-metal firmware · Device drivers · SIMD/Helium · GEMM · Quantized inference · FPGA acceleration
 
