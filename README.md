@@ -1,44 +1,44 @@
-# Senior Embedded Software Engineer | C/C++ | Embedded Linux/RTOS | Performance Optimization & AI Inference
+# Embedded Systems & AI Inference
 
-I develop **embedded C/C++ software** across embedded Linux, RTOS, and bare-metal systems, targeting Arm Cortex-M/A, ESP32, and RISC-V platforms. My background includes real-time and multithreaded software, device drivers, communication protocols, digital signal processing, memory-efficient design, hardware/software integration, and performance optimization.
+Senior embedded software engineer specializing in C/C++, DSP/AI acceleration, and performance optimization across microcontrollers, CPUs, GPUs, and FPGAs.
 
-My recent engineering work includes embedded AI inference runtimes, architecture-specific INT8 kernels, SIMD and assembly optimization, multicore execution, and FPGA-based acceleration. I contribute to semiconductor-vendor-maintained open-source libraries, emphasizing correctness, API compatibility, benchmark-driven optimization, and validation on physical hardware.
-
-[Executive Summary: Embedded Software & AI Performance](./OpenSource_Contributions_Engineering_Infographic.webp)
+My open-source work focuses on computational kernels, architecture-specific optimization, multicore execution, and hardware-validated performance improvements.
 
 ## Open-Source Contributions
 
-### Espressif Systems — Independent Open-Source Contributor
+### NVIDIA — TensorRT-LLM
 
-Contributions to ESP-NN, ESP-DL, and embedded inference runtime development for ESP32-S3 and ESP32-P4.
+- [PR #23433](https://github.com/NVIDIA/TensorRT-LLM/pull/23433) — **10.43% lower aggregate NVFP4 GEMM kernel time** across 1,343 matrix shapes on Blackwell SM120. Expanded CUTLASS-based autotuning from three to seven tile configurations, preserving tactic compatibility with bit-exact validation on tested BF16, FP16, and FP32 configurations. *(Submitted)*
 
-#### Merged Contributions
+### Arm — CMSIS-NN
 
-- **[ESP-NN — PR #46](https://github.com/espressif/esp-nn/pull/46)** — Accelerated batched INT8 fully connected operations through optimized 1×1 convolution and multicore execution. Measured kernel-level speedups of up to **4.0× on ESP32-S3 and 40.7× on ESP32-P4** for representative workloads versus the prior implementations. Released in [ESP-NN v1.5.0](https://github.com/espressif/esp-nn/releases/tag/v1.5.0).
-- **[ESP-NN — PR #63](https://github.com/espressif/esp-nn/pull/63)** — Implemented scratch-free, weight-stationary batched INT8 fully connected execution using RISC-V PIE acceleration, with benchmark-driven dispatch and fallback selection.
-- **[ESP-NN — PR #60](https://github.com/espressif/esp-nn/pull/60)** — Extended existing INT8 fully connected APIs to support dual-core execution through output-channel partitioning without additional scratch memory or API changes. Demonstrated **14.1% lower end-to-end model latency** on ESP32-S3 using a compact pretrained Transformer.
+- [PR #280](https://github.com/ARM-software/CMSIS-NN/pull/280) — **Up to 3.0× faster batched INT8 fully connected operations** using Helium tiled GEMM on Cortex-M85. Eliminated weight-buffer overreads while preserving the public API and scratch-memory requirements. *(Submitted)*
 
-#### Submitted Contributions & Engineering Research
+### Espressif — ESP-NN, ESP-DL & ESP-DSP
 
-- **[ESP-NN — PR #70](https://github.com/espressif/esp-nn/pull/70)** — Extended scratch-free dual-core fully connected execution to batched workloads on ESP32-S3 and ESP32-P4, using output-channel partitioning and weight-stationary execution where applicable.
-- **[ESP-DL — PR #346](https://github.com/espressif/esp-dl/pull/346)** — Developed an ESP32-S3 hardware-accelerated INT8 Attention query–key path using Xtensa assembly and QACC accumulation. Measured **1.74× faster Attention operator execution** with identical tested outputs.
-- **[ESP-DL — PR #347](https://github.com/espressif/esp-dl/pull/347)** — Developed benchmark-driven dual-core GEMM scheduling for INT8, INT16, and W8A16 workloads, achieving operator-level speedups of up to **1.36× for INT8 and 1.91× for W8A16**.
-- **[ESP-NN — Issue #54](https://github.com/espressif/esp-nn/issues/54)** — Prototyped accelerated INT8 `BATCH_MATMUL` and experimental TensorFlow Lite Micro operator integration, enabling compact Transformer inference with up to **3.8× faster end-to-end execution** on embedded hardware.
+- [ESP-NN #46](https://github.com/espressif/esp-nn/pull/46) — **Up to 40.7× faster on ESP32-P4 and 4.0× on ESP32-S3** for selected batched INT8 fully connected workloads. *(Merged; [v1.5.0](https://github.com/espressif/esp-nn/releases/tag/v1.5.0))*
+- [ESP-NN #63](https://github.com/espressif/esp-nn/pull/63) and [#60](https://github.com/espressif/esp-nn/pull/60) — Weight-stationary SIMD kernels and scratch-free dual-core execution. *(Merged)*
+- Additional submitted work: [batched dual-core FC](https://github.com/espressif/esp-nn/pull/70), [Attention acceleration](https://github.com/espressif/esp-dl/pull/346), [dual-core GEMM](https://github.com/espressif/esp-dl/pull/347), and DSP correctness and memory-safety fixes ([#127](https://github.com/espressif/esp-dsp/pull/127), [#128](https://github.com/espressif/esp-dsp/pull/128)).
+
+### Zephyr RTOS
+
+- [Issue #127882](https://github.com/zephyrproject-rtos/zephyr/issues/127882) — Proposed and prototyped an ESP-DSP backend for Zephyr's zDSP subsystem. *(RFC)*
 
 ## Selected Engineering Projects
 
-### Embedded Software & Firmware
+| Project | Focus |
+| --- | --- |
+| [MemKit](https://github.com/NetKit-Labs/memkit) | Memory-efficient C/C++ containers and lock-free data structures |
+| [NetKit](https://github.com/NetKit-Labs/netkit) | Portable embedded neural-network inference |
+| [NPUKit](https://github.com/NetKit-Labs/npukit) | FPGA-based INT8 systolic-array accelerator |
+| [KWSKit](https://github.com/NetKit-Labs/kwskit) | Zephyr RTOS, streaming audio, DSP and AI inference |
+| [adxl345](https://github.com/NetKit-Labs/adxl345) / [uartcom](https://github.com/NetKit-Labs/uartcom) | Linux kernel drivers and bare-metal firmware |
 
-- **[MemKit](https://github.com/NetKit-Labs/memkit)** — Modern C++26/C23 container library featuring memory-efficient containers, lock-free queues, ring buffers, memory pools, and static, arena, heap, and virtual-memory backing for microcontrollers and embedded Linux.
-- **[KWSKit](https://github.com/NetKit-Labs/kwskit)** — Multithreaded Zephyr RTOS firmware on Arm Cortex-M4F, integrating streaming audio, DSP, neural-network inference, and hardware performance measurement.
-- **[adxl345](https://github.com/NetKit-Labs/adxl345)** — Linux kernel I²C accelerometer driver with interrupt-driven acquisition, C++ userspace library, automated tests, and hardware validation on Arm Cortex-A53.
-- **[uartcom](https://github.com/NetKit-Labs/uartcom)** — Register-level STM32F446RE USART driver and bare-metal C++ firmware with interrupt-driven I/O, custom startup and clock configuration, and automated tests.
+## Technical Expertise
 
-### Embedded AI Inference & Hardware Acceleration
-
-- **[NetKit](https://github.com/NetKit-Labs/netkit)** — Portable C++ FP32/INT8 neural-network inference runtime for microcontrollers and embedded Linux, integrating CMSIS-NN, ESP-NN, and XNNPACK. Selected INT8 kernels achieve up to **10× faster execution** than TensorFlow Lite Micro reference implementations.
-- **[NPUKit](https://github.com/NetKit-Labs/npukit)** — FPGA-based INT8 neural-network accelerator on Zynq-7020, featuring an 8×8 SystemVerilog systolic GEMM array, AXI DMA tiling, and hardware/software integration validated on physical hardware.
+C/C++ · CUDA/CUTLASS · Embedded Linux · Zephyr · FreeRTOS/ESP-IDF · Bare-metal firmware · Device drivers · SIMD/Helium · GEMM · Quantized inference · FPGA acceleration
 
 ---
 
-[NetKit Labs](https://github.com/NetKit-Labs) · [Personal Repositories](https://github.com/jameslavrenz?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/jameslavrenz/)
+[LinkedIn](https://www.linkedin.com/in/jameslavrenz/) · [NetKit Labs](https://github.com/NetKit-Labs)
+
