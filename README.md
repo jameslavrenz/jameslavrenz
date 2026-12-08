@@ -8,7 +8,7 @@ My open-source work focuses on computational kernels, architecture-specific opti
 
 ### NVIDIA — TensorRT-LLM
 
-- [PR #23433](https://github.com/NVIDIA/TensorRT-LLM/pull/23433) — **10.43% lower aggregate NVFP4 GEMM kernel time** across 1,343 matrix shapes on Blackwell SM120. Expanded CUTLASS-based autotuning from three to seven tile configurations, preserving tactic compatibility with bit-exact validation on tested BF16, FP16, and FP32 configurations. *(Submitted)*
+- [PR #23433](https://github.com/NVIDIA/TensorRT-LLM/pull/23433) — **10.43% lower aggregate NVFP4 GEMM kernel time** across 1,343 matrix shapes on Blackwell SM120. Expanded CUTLASS-based autotuning from three to seven tile configurations, preserving tactic compatibility with bit-exact validation on tested BF16, FP16, and FP32 configurations. *(Approved)*
 
 ### Arm — CMSIS-NN
 
