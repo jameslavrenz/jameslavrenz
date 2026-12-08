@@ -4,7 +4,7 @@ Senior embedded software engineer specializing in C/C++, DSP/AI acceleration, an
 
 My open-source work focuses on computational kernels, architecture-specific optimization, multicore execution, and hardware-validated performance improvements.
 
-## Open-Source Contributions
+## Selected Open-Source Contributions
 
 ### NVIDIA — TensorRT-LLM
 
