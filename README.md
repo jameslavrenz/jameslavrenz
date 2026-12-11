@@ -1,4 +1,4 @@
-# Embedded Systems & AI Inference
+# Embedded Systems
 
 Senior / Staff embedded software engineer specializing in C/C++, DSP/AI acceleration, and performance optimization across MCUs, MPUs, GPUs, and FPGAs.
 
