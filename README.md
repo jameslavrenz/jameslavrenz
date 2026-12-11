@@ -16,10 +16,6 @@ My open-source work focuses on computational kernels, architecture-specific opti
 - [ESP-NN #63](https://github.com/espressif/esp-nn/pull/63) and [#60](https://github.com/espressif/esp-nn/pull/60) — Weight-stationary SIMD kernels and scratch-free dual-core execution. *(Merged)*
 - Additional submitted work: [batched dual-core FC](https://github.com/espressif/esp-nn/pull/70), [Attention acceleration](https://github.com/espressif/esp-dl/pull/346), [dual-core GEMM](https://github.com/espressif/esp-dl/pull/347), and DSP correctness and memory-safety fixes ([#127](https://github.com/espressif/esp-dsp/pull/127), [#128](https://github.com/espressif/esp-dsp/pull/128)).
 
-### Zephyr RTOS
-
-- [Issue #127882](https://github.com/zephyrproject-rtos/zephyr/issues/127882) — Proposed and prototyped an ESP-DSP backend for Zephyr's zDSP subsystem. *(RFC)*
-
 ## Selected Engineering Projects
 
 | Project | Focus |
