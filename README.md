@@ -10,6 +10,10 @@ My open-source work focuses on computational kernels, architecture-specific opti
 
 - [PR #23433](https://github.com/NVIDIA/TensorRT-LLM/pull/23433) — **Up to 3.13× NVFP4 GEMM kernel speedup and 10.43% lower aggregate kernel time** across 1,343 shapes on RTX PRO 6000 Blackwell; CUDA/CUTLASS autotuning (3→7 tiles), bit-exact BF16/FP16/FP32 validation.
 
+### Arm — CSMIS-NN
+
+- [PR #280](https://github.com/arm/cmsisnn/pull/280) — **Prototyped up to 3.13× NVFP4 GEMM kernel speedup and 10.43% lower aggregate kernel time** across 1,343 shapes on RTX PRO 6000 Blackwell; CUDA/CUTLASS autotuning (3→7 tiles), bit-exact BF16/FP16/FP32 validation.
+
 ### Espressif — ESP-NN, ESP-DL & ESP-DSP
 
 - [ESP-NN #46](https://github.com/espressif/esp-nn/pull/46) — **Up to 40.7× faster on ESP32-P4 and 4.0× on ESP32-S3** for selected batched INT8 fully connected workloads. *(Merged; [v1.5.0](https://github.com/espressif/esp-nn/releases/tag/v1.5.0))*
